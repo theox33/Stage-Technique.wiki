@@ -17,10 +17,10 @@ Cette version de l'API contient :
   - [Worker](Worker)
 - Mécanisme de synchronisation
   - [Principe de la synchronisation V4](synchronisation/Synchronisation)
-  - [Routes](synchronisation/Routes)
-  - [Etat de l'API](synchronisation/Etat-de-l'API)
-  - [Queues](synchronisation/Queues)
-  - [Traitement de la synchronisation](synchronisation/traitement)
+  - [Routes](Routes)
+  - [Etat de l'API](Etat-de-l'API)
+  - [Queues](Queues)
+  - [Traitement de la synchronisation](traitement)
 - Cookbook, instructions pas-à-pas pour certaines opérations courrantes
   - [Ajouter un module à la synchronisation](cookbook/Ajouter-un-module-à-la-synchronisation)
   - [Créer un nouveau Worker](cookbook/Créer-un-nouveau-Worker)
