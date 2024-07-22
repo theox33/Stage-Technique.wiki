@@ -22,5 +22,5 @@ Cette version de l'API contient :
   - [Queues](Queues)
   - [Traitement de la synchronisation](traitement)
 - Cookbook, instructions pas-à-pas pour certaines opérations courrantes
-  - [Ajouter un module à la synchronisation](cookbook/Ajouter-un-module-à-la-synchronisation)
-  - [Créer un nouveau Worker](cookbook/Créer-un-nouveau-Worker)
+  - [Ajouter un module à la synchronisation](Ajouter-un-module-à-la-synchronisation)
+  - [Créer un nouveau Worker](Créer-un-nouveau-Worker)
