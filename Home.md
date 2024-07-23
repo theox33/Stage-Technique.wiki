@@ -6,8 +6,8 @@ Il n'est pas question ici d'exposer l'architecture complète du logiciel et de s
 
 Néanmoins, même sans avoir pris connaissance de tous les répertoires gravitant autour du logiciel ePack HYGIENE, il m'a été possible d'effectuer le travail demandé en me focalisant uniquement sur **2 répertoires** d'intérêt : 
 
-* back-office-manager-v4
-* ePack-API
+* `back-office-manager-v4`
+* `ePack-API`
 
 ***
 Dans de grandes lignes, le `back office manager` est une interface graphique web côté client permettant une consultation et personnalisation avancée à distance de la solution (gestion de paramètres, graphiques de suivi, édition des modules...). Cela accorde au client la possibilité de contrôler sa solution depuis n'importe où et de gagner en sécurité. Il n'est pas nécessaire que les employés ayant accès à la solution physique en cuisine aient accès à tous les droits.
