@@ -13,7 +13,7 @@ Cette version de l'API contient :
 ## Contenu de la documentation
 
 - Informations générale sur l'application
-  - [Modèle de données](ePack-API - Home/Models)
+  - [Modèle de données](ePack-API---Home/Models)
   - [Worker](Worker)
 - Mécanisme de synchronisation
   - [Principe de la synchronisation V4](synchronisation/Synchronisation)
